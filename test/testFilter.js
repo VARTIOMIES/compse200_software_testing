@@ -18,11 +18,11 @@ describe("filter", function () {
         });
         it("returns an empty array when no elements match", function () {
             const result = filter([1, 2, 3], (n) => n > 100);
-            expect(result).to.deep.equal([[]]);
+            expect(result).to.deep.equal([]);
         });
         it("handles null or undefined arrays", function () {
-            expect(filter(null, () => true)).to.deep.equal([[]]);
-            expect(filter(undefined, () => true)).to.deep.equal([[]]);
+            expect(filter(null, () => true)).to.deep.equal([]);
+            expect(filter(undefined, () => true)).to.deep.equal([]);
         });
         it("doesn't modify the original array"), function () {
             const original_array = [1,2,3]
