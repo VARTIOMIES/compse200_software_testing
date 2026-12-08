@@ -9,6 +9,8 @@ on:
   pull_request:
     branches: [ "main" ]
 
+permissions:
+  contents: read
 jobs:
   build:
 
@@ -30,6 +32,8 @@ jobs:
     - run: npm run build --if-present
     - name: Run tests with coverage
       run: npm run test:coverage
+    - name: Check coverage file
+      run: ls -lh coverage/lcov.info && head -n 20 coverage/lcov.info
 
     - name: Coveralls GitHub Action
       uses: coverallsapp/github-action@v2.3.8
