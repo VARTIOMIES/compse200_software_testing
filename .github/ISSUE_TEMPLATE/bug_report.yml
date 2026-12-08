@@ -1,0 +1,36 @@
+name: Bug Report
+description: Report a defect found during testing or use
+labels: ["bug", "status:triage"]
+body:
+  - type: input
+    id: date-found
+    attributes:
+      label: Date Found
+      description: When the defect was observed (if different from issue creation date)
+      placeholder: YYYY-MM-DD
+  - type: input
+    id: build-found
+    attributes:
+      label: Build / CI Run Where Found
+      description: Version, commit, or GitHub Actions run number where the bug appeared
+      placeholder: e.g. run #104 or v1.1.0-rc1
+  - type: input
+    id: target-version
+    attributes:
+      label: Target Version
+      description: Planned release/version for the fix (or set the issue Milestone)
+      placeholder: e.g. v1.2.0
+  - type: textarea
+    id: expected-actual
+    attributes:
+      label: Expected vs. Actual Result
+      description: What should happen vs. what actually happened (include test name or error)
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: Minimal steps or test case to trigger the defect
+    validations:
+      required: true
