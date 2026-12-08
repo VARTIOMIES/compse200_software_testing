@@ -8,7 +8,7 @@ const SAMPLE_USERS = [
 ]
 
 describe("filter", function () {
-    describe("", function () {
+    describe("valid inputs", function () {
         it("filters out by booleans", function () {
             expect(filter(SAMPLE_USERS, ({active}) => active)).to.deep.include({ 'user': 'barney', 'active': true })
         });
@@ -20,25 +20,17 @@ describe("filter", function () {
             const result = filter([1, 2, 3], (n) => n > 100);
             expect(result).to.deep.equal([]);
         });
+    });
+    describe("invalid inputs", function () {
         it("handles null or undefined arrays", function () {
             expect(filter(null, () => true)).to.deep.equal([]);
             expect(filter(undefined, () => true)).to.deep.equal([]);
         });
-        it("doesn't modify the original array"), function () {
-            const original_array = [1,2,3]
-            const copy_of_array = [...original_array] // Copies the arrays items to a new array
-            filter(original_array,(x) => x === 2);
-            expect(original_array).to.deep.equal(copy_of_array)
-        }
-
-    })
-
-    describe("", function () {
-        it("", function () {
-            expect()
-        })
-    })
-    it("",function () {
-
-    })
-})
+    });
+    it("doesn't modify the original array", function () {
+        const original_array = [1,2,3]
+        const copy_of_array = [...original_array] // Copies the arrays items to a new array
+        filter(original_array,(x) => x === 2);
+        expect(original_array).to.deep.equal(copy_of_array)
+    });
+});
