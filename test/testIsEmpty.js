@@ -38,7 +38,7 @@ describe("isEmpty", () => {
     });
   });
 
-  descbribe("Invalid inputs", () => {
+  describe("Invalid inputs", () => {
     it("should return false for a non-empty array", () => {
       expect(isEmpty(["dress", "shirt", "pants"])).to.be.false;
     });
