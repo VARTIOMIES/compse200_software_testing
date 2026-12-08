@@ -22,6 +22,15 @@
   "scripts": {
     "test": "mocha",
     "test:coverage": "c8 --reporter=lcov --reporter=text mocha"
+  },
+  "c8": {
+    "all": true,
+    "exclude": [
+      "test/**",
+      "src/.internal/**",
+      "coverage/**",
+      "node_modules/**"
+    ]
   }
 }
 
