@@ -11,6 +11,6 @@ describe("defaultTo", function () {
     });
 
     it("returns undefined when input is (undefined,undefined)",function (){
-        expect(()=>defaultTo(undefined,undefined)).to.equal(undefined)
+        expect(defaultTo(undefined,undefined)).to.be.undefined
     });
 })
