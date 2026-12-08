@@ -1,7 +1,7 @@
 import { expect } from "chai";
-import add from "../src/add.js";
+import add from "../../src/add.js";
 
-describe("add() Unit Tests", function () {
+describe("add() AI Unit Tests", function () {
   // Equivalence Partitioning
 
   describe("Equivalence Partitioning", function () {

@@ -1,7 +1,7 @@
 import capitalize from "../src/capitalize.js";
 import { expect } from "chai";
 
-describe("Capitalize", () => {
+describe("capitalize", () => {
   it("should capitalize the first letter of a string", () => {
     expect(capitalize("dress")).to.equal("Dress");
   });

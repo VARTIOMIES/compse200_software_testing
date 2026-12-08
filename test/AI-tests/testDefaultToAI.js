@@ -1,7 +1,7 @@
 import { expect } from "chai";
-import defaultTo from "../src/defaultTo.js";
+import defaultTo from "../../src/defaultTo.js";
 
-describe("defaultTo() Unit Tests", function () {
+describe("defaultTo() AI Unit Tests", function () {
   // Equivalence Partitioning
 
   describe("Equivalence Partitioning", function () {
